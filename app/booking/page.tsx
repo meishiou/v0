@@ -8,16 +8,16 @@ import { Users, Home, Coffee, Check, X, Calendar, Clock, CreditCard, Phone, Aler
 const bookingPlans = [
   {
     icon: Users,
-    title: "大包棟",
+    title: "全房預訂",
     subtitle: "Complete Privacy",
     price: "NT$ 13,000 起 / 晚",
-    description: "3+1間房，一個家。專屬於你們的私密時光，適合家族旅遊或好友聚會",
+    description: "全房型，一個家。專屬於你們的私密時光，適合家族旅遊或好友聚會",
     features: [
       "3+1間獨立房間(最多12人+加床2人)",
       "房型人數 2/2+2/4/4",
       "免費停車位 2+2 個",
       "免費自行車借用",      
-      "獨享整棟空間與設施",
+      "獨享空間與設施",
       "大廳可煮火鍋",
       "住宿附手作早餐(續住9折則無)",
       "烤肉、戲水池(6~9月)空瑜設備...加價Go",
@@ -28,16 +28,16 @@ const bookingPlans = [
   },
   {
     icon: Home,
-    title: "小包棟",
+    title: "彈性保留",
     subtitle: "Flexible Booking",
     price: "NT$ 7,100 起 / 晚",
-    description: "預訂部分房間，空房不使用以低消價計算，我們不接外客。享有包棟般的寧靜，更彈性的選擇",
+    description: "預訂部分房間，空房不使用以低消價計算，我們不接外客。享有專屬於你們的寧靜，更彈性的選擇",
     features: [
       "預訂 1 間房+空房低消即可啟動",
       "空房低消費用：NT$ 1,500 起/ 間",
       "免費停車位 2+2 個",
       "免費自行車借用",
-      "同樣享有包棟隱私",
+      "不接待外客，同樣享有隱私",
       "大廳可煮火鍋",
       "住宿附手作早餐(續住9折則無)",
       "烤肉、戲水池(6~9月)、空瑜設備...加價Go",
@@ -82,7 +82,7 @@ const houseRules = [
     items: [
       { text: "歡迎兒童入住", allowed: true },      
       { text: "22:00 後請降低音量", allowed: true },
-      { text: "包棟可接待小型寵物，請事先提出商議", allowed: true },
+      { text: "全房預約、彈性保留方案可接待小型寵物，請事先提出商議", allowed: true },
       { text: "室內禁止吸菸（含電子菸）", allowed: false },
     ],
   },
@@ -103,8 +103,8 @@ const faqItems = [
     answer: "入住時間為下午 3:00 後，退房時間為上午 11:00 前。如需提早放行李，請事先告知。",
   },
   {
-    question: "米修 B&B 包棟最多可以住幾人？",
-    answer: "大包棟為 3+1 間房，最多可入住 12 人，並可加床 2 人。",
+    question: "米修 B&B 最多可以住幾人？",
+    answer: "全房預約方案為 3+1 間房，最多可入住 12 人，並可加床 2 人。",
   },
   {
     question: "米修 B&B 有提供早餐嗎？",
@@ -116,11 +116,11 @@ const faqItems = [
   },
   {
     question: "米修 B&B 有停車位嗎？",
-    answer: "有提供免費停車位，大包棟與小包棟約可停 2+2 個車位，單間慢活提供 1 個停車位。",
+    answer: "有提供免費停車位，全房預約與彈性保留方案可停 2+2 個車位，單間慢活提供 1 個停車位。",
   },
   {
     question: "米修 B&B 可以攜帶寵物嗎？",
-    answer: "包棟可接待小型寵物，請於訂房前先提出並與民宿商議。",
+    answer: "全房預約、彈性保留方案可接待小型寵物，請於訂房前先提出並與民宿商議。",
   },
   {
     question: "米修 B&B 有提供自行車嗎？",
