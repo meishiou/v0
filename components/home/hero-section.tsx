@@ -79,7 +79,7 @@ export function HeroSection() {
   </p>
 
   <p className="text-white/70 text-base md:text-lg mb-2">
-    3+1 個房間的小民宿 為您親手打造的家
+    安農溪畔的小民宿 為您親手打造的家
   </p>
 
   <p className="text-white/60 text-sm">

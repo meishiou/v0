@@ -42,7 +42,7 @@ export function RoomGrid() {
             Our Rooms
           </p>
           <h2 className="text-3xl md:text-4xl font-light text-foreground mb-4">
-            3+1 個乾淨清爽的房間
+            乾淨清爽的房間
           </h2>
           <p className="text-muted-foreground max-w-xl mx-auto leading-relaxed">
             每一處光線落下的地方，都有我們對生活的想像，
