@@ -39,7 +39,7 @@ interface HandmadeItem {
   link?: string; // 選填的連結屬性
 }
 
-// 2. 補齊所有項目的欄位，並將手作課程圖片設為 enjoy-05.webp，點擊目標設為 enjoy-050.webp
+// 2. 補齊所有項目的欄位，植物音樂盒工作坊圖片沿用 enjoy-05.webp，連結至米修手作官方 LINE
 const handmadeItems: HandmadeItem[] = [
   {
     title: "米修家散步攻略1-安農溪分洪堰公園",
@@ -60,10 +60,10 @@ const handmadeItems: HandmadeItem[] = [
     link: "",
   },
   {
-    title: "玩生活小手作課程",
-    story: "2026年米修家的主題玩生活小手作課程是手機掛繩，您可以現場挑選自己喜歡的顏色體驗基礎+一點點變化的法式Marcrame棉繩編織，成品實用新手友善容易上手，歡迎點照片看詳細資訊、右上方Line圖標按鈕聯繫預約 一起 玩生活。",
+    title: "2027 植物音樂盒工作坊",
+    story: "讓一片葉子，成為一首歌的起點。\n\n米修B&B × 米修手作，2027/1/8~2027/5/31期間推出三天兩夜的跨域手作工作坊，結合植物感測、電子電路、木工製作與數位音樂，帶領您從零到有，親手打造專屬的植物音樂盒。\n\n兩人一組、小班共學、兩泊五食，適合對生活充滿好奇、喜歡動手探索的您。\n\n點擊上方圖片連結米修手作官方line@269kqdyo，了解課程詳情及預約諮詢。",
     image: "/images/enjoy-05.webp",
-    link: "/images/enjoy-050.webp",
+    link: "https://line.me/R/ti/p/@269kqdyo",
   },
 ]
 
@@ -195,7 +195,7 @@ export default function SpacePage() {
                 key={item.title}
                 className="group bg-card rounded-2xl overflow-hidden border border-border hover:border-primary/30 transition-all duration-300"
               >
-                {/* 3. 圖片邏輯：如果資料有填寫 link 就用 <a> 標籤包起來，讓它可以點擊開新視窗看大圖 */}
+                {/* 3. 圖片邏輯：如果資料有填寫 link 就用 <a> 標籤包起來，讓它可以點擊開新分頁 */}
                 {item.link ? (
                   <a href={item.link} target="_blank" rel="noopener noreferrer" className="block overflow-hidden">
                     <div 
@@ -214,7 +214,7 @@ export default function SpacePage() {
                 
                 <div className="p-6">
                   <h3 className="text-xl font-semibold text-foreground mb-3">{item.title}</h3>
-                  <p className="text-foreground/70 leading-relaxed text-sm">
+                  <p className="text-foreground/70 leading-relaxed text-sm whitespace-pre-line">
                     {item.story}
                   </p>
                 </div>

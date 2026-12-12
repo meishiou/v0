@@ -168,6 +168,14 @@ export default function Footer() {
                 >
                   其他事項
                 </a>
+                <a
+                  href="/images/green-living.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3 py-1.5 text-xs rounded-lg bg-secondary/50 text-muted-foreground hover:bg-primary hover:text-primary-foreground transition-all duration-200 border border-border/40"
+                >
+                  環保守護宣言
+                </a>
               </div>
             </div>
           </div>
