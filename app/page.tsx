@@ -48,9 +48,9 @@ export default function HomePage() {
                 <h3 className="font-semibold text-foreground">一起實踐源頭減量</h3>
                 <ul className="mt-2 list-disc space-y-1 pl-5">
                   <li>不提供各式免洗餐具（含保麗龍、塑膠及紙製餐具）</li>
-                  <li>不提供一次用牙刷、牙膏、梳子、刮鬍刀等個人衛生用品</li>
+                  <li>不主動提供一次用牙刷、牙膏、梳子、刮鬍刀等個人衛生用品</li>
                   <li>不提供瓶裝飲用水</li>
-                  <li>續住期間不主動更換床單、被套及毛巾</li>
+                  <li>綠色旅遊享優惠，續住期間不進行房務整潔及更換床單、被套及毛巾(若有特殊需求請洽米修)</li>
                 </ul>
               </div>
             </div>
