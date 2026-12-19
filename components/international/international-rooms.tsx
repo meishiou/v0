@@ -40,8 +40,8 @@ const sectionCopy = {
   en: {
     eyebrow: "ROOMS",
     title: "Four rooms, each with its own character.",
-    intro: "Choose the room that fits the way you travel. All rooms have a private bathroom, and breakfast is included in the rates below.",
-    priceNote: "Weekdays to Peak Holidays",
+    intro: "Choose the room that fits the way you travel. All rooms have a private bathroom, and breakfast is included in the rates below. For stays before January 1, 2027, please contact us for rates.",
+    priceNote: "Weekdays to Lunar New Year · From Jan 1, 2027",
     breakfast: "Breakfast included",
     previous: "Previous room",
     next: "Next room",
@@ -50,8 +50,8 @@ const sectionCopy = {
   ja: {
     eyebrow: "ROOMS",
     title: "それぞれに個性のある、4つの客室。",
-    intro: "旅のスタイルに合うお部屋をお選びください。全室専用バスルーム付き。下記料金には朝食が含まれています。",
-    priceNote: "平日 〜 春節期間",
+    intro: "旅のスタイルに合うお部屋をお選びください。全室専用バスルーム付き。下記料金には朝食が含まれています。2026年12月31日までの宿泊料金はお問い合わせください。",
+    priceNote: "平日 〜 春節期間 · 2027年1月1日以降",
     breakfast: "朝食付き",
     previous: "前の客室",
     next: "次の客室",
@@ -60,8 +60,8 @@ const sectionCopy = {
   ko: {
     eyebrow: "ROOMS",
     title: "저마다 다른 분위기의 네 객실.",
-    intro: "여행 방식에 맞는 객실을 골라보세요. 모든 객실에 전용 욕실이 있으며, 아래 요금에는 조식이 포함됩니다.",
-    priceNote: "평일 → 설 연휴",
+    intro: "여행 방식에 맞는 객실을 골라보세요. 모든 객실에 전용 욕실이 있으며, 아래 요금에는 조식이 포함됩니다. 2026년 12월 31일까지의 숙박 요금은 문의해 주세요.",
+    priceNote: "평일 → 설 연휴 · 2027년 1월 1일부터",
     breakfast: "조식 포함",
     previous: "이전 객실",
     next: "다음 객실",
@@ -119,21 +119,21 @@ const amenityLabels: Record<InternationalLocale, Record<AmenityKey, string>> = {
 
 const rooms: Record<InternationalLocale, Room[]> = {
   en: [
-    { key: "red", image: "/images/international/room-red.webp", name: "The Red Room", zhName: "瑞德溫", area: "36 m²", guests: "2 guests", bed: "1 Queen bed", bathroom: "Private bathroom · Separate shower area", balcony: "Private balcony", extra: "No extra bed", price: "NT$2,600 — 4,200 / room", alt: "The Red Room at Meishiou B&B, with a Queen bed and warm wood details.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
-    { key: "green", image: "/images/international/room-green.webp", name: "The Green Room", zhName: "格林森", area: "40 m²", guests: "4 guests", bed: "2 double beds · 6 × 7 ft each", bathroom: "Private bathroom · Separate shower area", balcony: "Private balcony", extra: "No extra bed", price: "NT$3,600 — 5,800 / room", alt: "The Green Room at Meishiou B&B, a spacious room with two double beds.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
-    { key: "blue", image: "/images/international/room-blue.webp", name: "The Blue Room", zhName: "布魯水瀾", area: "36 m²", guests: "2 guests · Extra bed for 1–2", bed: "1 Queen bed", bathroom: "Private bathroom · Bathtub", balcony: "Private balcony", extra: "Extra bed · NT$800/person", price: "NT$2,800 — 4,600 / room", alt: "The Blue Room at Meishiou B&B, with a Queen bed and blue interior.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "bathtub", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "red", image: "/images/international/room-red.webp", name: "The Red Room", zhName: "瑞德溫", area: "36 m²", guests: "2 guests", bed: "1 Queen bed", bathroom: "Private bathroom · Separate shower area", balcony: "Private balcony", extra: "No extra bed", price: "NT$2,750 — 4,500 / room", alt: "The Red Room at Meishiou B&B, with a Queen bed and warm wood details.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "green", image: "/images/international/room-green.webp", name: "The Green Room", zhName: "格林森", area: "40 m²", guests: "4 guests", bed: "2 double beds · 6 × 7 ft each", bathroom: "Private bathroom · Separate shower area", balcony: "Private balcony", extra: "No extra bed", price: "NT$3,750 — 6,200 / room", alt: "The Green Room at Meishiou B&B, a spacious room with two double beds.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "blue", image: "/images/international/room-blue.webp", name: "The Blue Room", zhName: "布魯水瀾", area: "36 m²", guests: "2 guests · Extra bed for 1–2", bed: "1 Queen bed", bathroom: "Private bathroom · Bathtub", balcony: "Private balcony", extra: "Extra bed · NT$800/person (Lunar New Year: NT$1,000)", price: "NT$2,950 — 5,000 / room", alt: "The Blue Room at Meishiou B&B, with a Queen bed and blue interior.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "bathtub", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
     { key: "mix", image: "/images/international/room-mix.webp", name: "The Mix Room", zhName: "米斯洛克", area: "38 m²", guests: "4 guests", bed: "1 Queen bed + 2 single beds", bathroom: "Private bathroom · Separate shower area", extra: "No extra bed", feature: "Slide & climbing play area", price: "NT$4,000 — 6,800 / room", alt: "The Mix Room at Meishiou B&B, with beds, a slide and a climbing play area.", amenities: ["ac", "tv", "dehumidifier", "wifi", "slide", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
   ],
   ja: [
-    { key: "red", image: "/images/international/room-red.webp", name: "The Red Room", zhName: "瑞德溫", area: "約36 m²", guests: "定員 2名", bed: "クイーンベッド 1台", bathroom: "専用バスルーム · シャワーエリア分離", balcony: "専用バルコニー", extra: "エキストラベッドのご用意はございません", price: "NT$2,600 — 4,200 / 1室", alt: "クイーンベッドと木の温もりがある米修B&Bの瑞德溫。", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
-    { key: "green", image: "/images/international/room-green.webp", name: "The Green Room", zhName: "格林森", area: "約40 m²", guests: "定員 4名", bed: "ダブルベッド 2台 · 各6×7フィート", bathroom: "専用バスルーム · シャワーエリア分離", balcony: "専用バルコニー", extra: "エキストラベッドのご用意はございません", price: "NT$3,600 — 5,800 / 1室", alt: "ダブルベッド2台を備えた広々とした米修B&Bの格林森。", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
-    { key: "blue", image: "/images/international/room-blue.webp", name: "The Blue Room", zhName: "布魯水瀾", area: "約36 m²", guests: "定員 2名 · 1〜2名追加可", bed: "クイーンベッド 1台", bathroom: "専用バスルーム · バスタブ付き", balcony: "専用バルコニー", extra: "追加料金 · 1名 NT$800", price: "NT$2,800 — 4,600 / 1室", alt: "クイーンベッドとブルーのインテリアが特徴の米修B&Bの布魯水瀾。", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "bathtub", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "red", image: "/images/international/room-red.webp", name: "The Red Room", zhName: "瑞德溫", area: "約36 m²", guests: "定員 2名", bed: "クイーンベッド 1台", bathroom: "専用バスルーム · シャワーエリア分離", balcony: "専用バルコニー", extra: "エキストラベッドのご用意はございません", price: "NT$2,750 — 4,500 / 1室", alt: "クイーンベッドと木の温もりがある米修B&Bの瑞德溫。", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "green", image: "/images/international/room-green.webp", name: "The Green Room", zhName: "格林森", area: "約40 m²", guests: "定員 4名", bed: "ダブルベッド 2台 · 各6×7フィート", bathroom: "専用バスルーム · シャワーエリア分離", balcony: "専用バルコニー", extra: "エキストラベッドのご用意はございません", price: "NT$3,750 — 6,200 / 1室", alt: "ダブルベッド2台を備えた広々とした米修B&Bの格林森。", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "blue", image: "/images/international/room-blue.webp", name: "The Blue Room", zhName: "布魯水瀾", area: "約36 m²", guests: "定員 2名 · 1〜2名追加可", bed: "クイーンベッド 1台", bathroom: "専用バスルーム · バスタブ付き", balcony: "専用バルコニー", extra: "追加料金 · 1名 NT$800（春節期間 NT$1,000）", price: "NT$2,950 — 5,000 / 1室", alt: "クイーンベッドとブルーのインテリアが特徴の米修B&Bの布魯水瀾。", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "bathtub", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
     { key: "mix", image: "/images/international/room-mix.webp", name: "The Mix Room", zhName: "米斯洛克", area: "約38 m²", guests: "定員 4名", bed: "クイーンベッド 1台 + シングルベッド 2台", bathroom: "専用バスルーム · シャワーエリア分離", extra: "エキストラベッドのご用意はございません", feature: "すべり台＆クライミング遊具", price: "NT$4,000 — 6,800 / 1室", alt: "ベッド、すべり台、クライミング遊具がある米修B&Bの米斯洛克。", amenities: ["ac", "tv", "dehumidifier", "wifi", "slide", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
   ],
   ko: [
-    { key: "red", image: "/images/international/room-red.webp", name: "The Red Room", zhName: "瑞德溫", area: "약 36㎡", guests: "2인", bed: "퀸사이즈 침대 1개", bathroom: "전용 욕실 · 분리형 샤워 공간", balcony: "전용 발코니", extra: "추가 침대 불가", price: "NT$2,600 — 4,200 / 객실", alt: "퀸사이즈 침대와 따뜻한 원목 디테일이 있는 Meishiou B&B의 Red Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
-    { key: "green", image: "/images/international/room-green.webp", name: "The Green Room", zhName: "格林森", area: "약 40㎡", guests: "4인", bed: "더블베드 2개 · 각 6×7 ft", bathroom: "전용 욕실 · 분리형 샤워 공간", balcony: "전용 발코니", extra: "추가 침대 불가", price: "NT$3,600 — 5,800 / 객실", alt: "더블베드 2개가 있는 넓은 Meishiou B&B의 Green Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
-    { key: "blue", image: "/images/international/room-blue.webp", name: "The Blue Room", zhName: "布魯水瀾", area: "약 36㎡", guests: "2인 · 1–2인 추가 가능", bed: "퀸사이즈 침대 1개", bathroom: "전용 욕실 · 욕조", balcony: "전용 발코니", extra: "추가 요금 · 1인 NT$800", price: "NT$2,800 — 4,600 / 객실", alt: "퀸사이즈 침대와 블루 인테리어가 있는 Meishiou B&B의 Blue Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "bathtub", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "red", image: "/images/international/room-red.webp", name: "The Red Room", zhName: "瑞德溫", area: "약 36㎡", guests: "2인", bed: "퀸사이즈 침대 1개", bathroom: "전용 욕실 · 분리형 샤워 공간", balcony: "전용 발코니", extra: "추가 침대 불가", price: "NT$2,750 — 4,500 / 객실", alt: "퀸사이즈 침대와 따뜻한 원목 디테일이 있는 Meishiou B&B의 Red Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "green", image: "/images/international/room-green.webp", name: "The Green Room", zhName: "格林森", area: "약 40㎡", guests: "4인", bed: "더블베드 2개 · 각 6×7 ft", bathroom: "전용 욕실 · 분리형 샤워 공간", balcony: "전용 발코니", extra: "추가 침대 불가", price: "NT$3,750 — 6,200 / 객실", alt: "더블베드 2개가 있는 넓은 Meishiou B&B의 Green Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
+    { key: "blue", image: "/images/international/room-blue.webp", name: "The Blue Room", zhName: "布魯水瀾", area: "약 36㎡", guests: "2인 · 1–2인 추가 가능", bed: "퀸사이즈 침대 1개", bathroom: "전용 욕실 · 욕조", balcony: "전용 발코니", extra: "추가 요금 · 1인 NT$800 (설 연휴 NT$1,000)", price: "NT$2,950 — 5,000 / 객실", alt: "퀸사이즈 침대와 블루 인테리어가 있는 Meishiou B&B의 Blue Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "balcony", "bathroomHeater", "bathtub", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
     { key: "mix", image: "/images/international/room-mix.webp", name: "The Mix Room", zhName: "米斯洛克", area: "약 38㎡", guests: "4인", bed: "퀸사이즈 침대 1개 + 싱글 침대 2개", bathroom: "전용 욕실 · 분리형 샤워 공간", extra: "추가 침대 불가", feature: "미끄럼틀 & 클라이밍 놀이 공간", price: "NT$4,000 — 6,800 / 객실", alt: "침대와 미끄럼틀, 클라이밍 놀이 공간이 있는 Meishiou B&B의 Mix Room.", amenities: ["ac", "tv", "dehumidifier", "wifi", "slide", "bathroomHeater", "towels", "toiletries", "hairDryer", "sharedFridge", "more"] },
   ],
 }

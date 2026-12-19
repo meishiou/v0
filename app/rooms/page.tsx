@@ -9,6 +9,7 @@ import { Maximize2, Users, Ruler, Bath, Wifi, Wind, Coffee, Tv } from "lucide-re
 const rooms = [
   {
     id: "The Red Room",
+    shortName: "瑞德溫",
     name: "瑞德溫雙人套房",
     subtitle: "The Red Room",
     tagline: "溫暖木色裡，藏著一點童趣與旅行感",
@@ -29,14 +30,15 @@ const rooms = [
     amenities: ["大陽台", "免費 Wi-Fi", "Hitachi冷暖空調", "除濕機", "浴室冷暖風機", "吹風機", "CD音響", "沐浴洗髮二合一洗浴乳", "毛巾", "迎賓茶點"],
     color: "bg-pink-50",
     price: {
-      weekday: "2600",
-      holiday: "3200",
-      peak: "3500",
-      lunar: "4200",
+      weekday: "2750",
+      holiday: "3600",
+      peak: "3800",
+      lunar: "4500",
     },
   },
   {
     id: "The Green Room",
+    shortName: "格林森",
     name: "格林森四人套房",
     subtitle: "The Green Room",
     tagline: "陽光灑進木質空間裡，享受輕盈的呼吸感",
@@ -57,14 +59,15 @@ const rooms = [
     amenities: ["大陽台", "免費 Wi-Fi", "Hitachi冷暖空調", "除濕機", "浴室冷暖風機", "吹風機", "CD音響", "沐浴洗髮二合一洗浴乳", "毛巾", "迎賓茶點"],
     color: "bg-teal-50",
     price: {
-      weekday: "3600",
-      holiday: "4200",
-      peak: "4800",
-      lunar: "5800",
+      weekday: "3750",
+      holiday: "4800",
+      peak: "5200",
+      lunar: "6200",
     },
   },
   {
     id: "The Blue Room",
+    shortName: "布魯水瀾",
     name: "布魯水瀾雙人套房",
     subtitle: "The Blue Room",
     tagline: "躺在大片木地板的沉靜與溫暖的海色調中放空",
@@ -79,20 +82,21 @@ const rooms = [
     specs: {
       size: "11坪",
       bed: "Queen size雙人床 x1",
-      capacity: "2人(加床1~2人 ; $800/人)",
+      capacity: "2人（可加床1～2人）",
       bathroom: "獨立衛浴（浴缸)",
     },
     amenities: ["大陽台", "泡澡浴缸", "免費 Wi-Fi", "Hitachi冷暖空調", "除濕機", "浴室冷暖風機", "吹風機", "CD音響", "沐浴洗髮二合一洗浴乳", "毛巾", "迎賓茶點"],
     color: "bg-orange-50",
     price: {
-      weekday: "2800",
-      holiday: "3400",
-      peak: "3800",
-      lunar: "4600",
+      weekday: "2950",
+      holiday: "3800",
+      peak: "4200",
+      lunar: "5000",
     },
   },
   {
     id: "The Mix Room",
+    shortName: "米斯洛克",
     name: "米斯洛克2+2人親子滑梯套房",
     subtitle: "The Mix Room",
     tagline: "探險樂園般的房間！秘密基地與滑梯完美融合",
@@ -250,7 +254,7 @@ export default function RoomsPage() {
 
                   {/* Amenities */}
                   <div>
-                    <h4 className="text-sm font-semibold text-foreground mb-3">房間設施</h4>
+                    <h4 className="text-sm font-semibold text-foreground mb-3">{room.shortName} 房間設施</h4>
                     <div className="flex flex-wrap gap-2">
                       {room.amenities.map((amenity) => (
                         <span 
@@ -267,12 +271,16 @@ export default function RoomsPage() {
                   <div>
                     <div className="flex items-center gap-2 mb-3">
                       <h4 className="text-sm font-semibold text-foreground">
-                        房價資訊
+                        {room.shortName} 房價資訊
                       </h4>
                       <span className="text-xs text-muted-foreground">
                         ※價格已含早餐
                       </span>
                     </div>
+
+                    <p className="text-xs text-muted-foreground mb-3">
+                      適用於 2027/1/1 起之入住日期；2026/12/31 以前之入住價格請洽官方 LINE。
+                    </p>
 
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                       <div className="border border-primary/20 rounded-xl p-3 text-center bg-white/70">
@@ -306,7 +314,10 @@ export default function RoomsPage() {
 
                     <div className="mt-3 text-xs text-muted-foreground leading-relaxed">
                       <p>※ 旺日定義：暑期週五六、連假、跨年夜</p>
-                      <p>※ 續住另有優惠，詳細請參閱訂房說明</p>
+                      {room.id === "The Blue Room" && (
+                        <p>※ 加床 NT$800／人，春節期間 NT$1,000／人（最多加床2人）</p>
+                      )}
+                      <p>※ 非春節期間續住第二晚起享9折優惠，續住不供早餐</p>
                     </div>
                   </div>
 

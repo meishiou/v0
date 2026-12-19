@@ -10,7 +10,7 @@ const bookingPlans = [
     icon: Users,
     title: "全房預訂",
     subtitle: "Complete Privacy",
-    price: "NT$ 13,000 起 / 晚",
+    price: "NT$ 13,450 起 / 晚",
     description: "全房型，一個家。專屬於你們的私密時光，適合家族旅遊或好友聚會",
     features: [
       "全房型最多可住 12+2 人(固定12/加床2)",
@@ -19,7 +19,7 @@ const bookingPlans = [
       "免費自行車借用",      
       "獨享空間與設施",
       "大廳可煮火鍋",
-      "住宿附手作早餐(續住9折則無)",
+      "住宿附手作早餐（非春節期間續住第二晚起9折，不供早餐）",
       "烤肉、戲水池(6~9月)空瑜設備...加價Go",
       "可接待小型寵物，請先提出商議",
       "代訂龜山島賞鯨/泛舟/SUP/沙灘車...等在地遊程",      
@@ -30,16 +30,16 @@ const bookingPlans = [
     icon: Home,
     title: "彈性保留",
     subtitle: "Flexible Booking",
-    price: "NT$ 7,100 起 / 晚",
+    price: "NT$ 7,250 起 / 晚",
     description: "預訂部分房間，空房不使用以低消價計算，我們不接外客。享有專屬於你們的寧靜，更彈性的選擇",
     features: [
       "預訂 1 間房+空房低消即可啟動",
-      "空房低消費用：NT$ 1,500 起/ 間",
+      "空房低消費用：NT$ 1,500 起／間（平日）；假日、旺日 NT$ 2,000，春節 NT$ 3,000／間",
       "免費停車位 2+2 個",
       "免費自行車借用",
       "不接待外客，同樣享有隱私",
       "大廳可煮火鍋",
-      "住宿附手作早餐(續住9折則無)",
+      "住宿附手作早餐（非春節期間續住第二晚起9折，不供早餐）",
       "烤肉、戲水池(6~9月)、空瑜設備...加價Go",
       "可接待小型寵物，請先提出商議",
       "代訂龜山島賞鯨/泛舟/SUP/沙灘車...等在地遊程",
@@ -50,7 +50,7 @@ const bookingPlans = [
     icon: Coffee,
     title: "單間慢活",
     subtitle: "Solo Retreat",
-    price: "NT$ 2,600 起 / 晚",
+    price: "NT$ 2,750 起 / 晚",
     description: "不論是獨旅、情侶、閏蜜或小家旅行都值得被好好款待。在米修，找回生活的節奏感",
     features: [
       "平日限定（週日至週四）",
@@ -58,7 +58,7 @@ const bookingPlans = [
       "可使用公共區域",
       "免費自行車借用",
       "免費停車位 1 個",
-      "住宿附手作早餐(續住9折則無)",
+      "住宿附手作早餐（非春節期間續住第二晚起9折，不供早餐）",
       "歡迎預約玩生活小手作課程",
       "代訂龜山島賞鯨/泛舟/SUP/沙灘車...等在地遊程",      
     ],
@@ -108,7 +108,7 @@ const faqItems = [
   },
   {
     question: "米修 B&B 有提供早餐嗎？",
-    answer: "住宿附手作早餐，但續住 9 折優惠方案不提供早餐。",
+    answer: "住宿附手作早餐；非春節期間續住第二晚起享 9 折優惠，續住不提供早餐。",
   },
   {
     question: "米修 B&B 可以烤肉嗎？",
@@ -177,6 +177,9 @@ export default function BookingPage() {
       {/* Booking Plans */}
       <section className="py-20 px-6 bg-background">
         <div className="max-w-6xl mx-auto">
+          <p className="text-sm text-muted-foreground text-center mb-8">
+            本頁房價適用於 2027 年 1 月 1 日起之入住日期；2026 年 12 月 31 日以前之入住價格，請透過官方 LINE 洽詢。
+          </p>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {bookingPlans.map((plan) => (
               <div

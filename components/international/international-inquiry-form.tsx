@@ -37,7 +37,7 @@ const copy = {
     other: "Other questions or requests",
     otherPlaceholder: "Arrival time, children, transport, EV charging, or anything else you would like us to know.",
     flexibleNote:
-      "If you choose “Yes,” only the rooms you need will be prepared for your stay, while the remaining guest rooms will be kept unavailable to other guests. An additional exclusive-use fee of NT$1,500 per unused room on weekdays or NT$2,000 per unused room on weekends and holidays applies.",
+      "If you choose “Yes,” only the rooms you need will be prepared for your stay, while the remaining guest rooms will be kept unavailable to other guests. For stays from Jan 1, 2027, the fee per unused room is NT$1,500 at weekday rates, NT$2,000 at holiday or peak rates, or NT$3,000 during Lunar New Year. Please inquire for earlier stays.",
     previewTitle: "Your inquiry text",
     previewIntro: "This text updates as you fill in the form. You can also copy the blank template before entering anything.",
     copyText: "Copy Inquiry Text",
@@ -76,7 +76,7 @@ const copy = {
     other: "その他のご質問・ご希望",
     otherPlaceholder: "到着予定時刻、お子様、交通手段、EV充電など、ご希望があればご記入ください。",
     flexibleNote:
-      "「希望する」を選択した場合、ご利用になる客室のみをご用意し、その他の客室はほかのお客様には販売しません。追加のプライバシー料金として、未使用の客室1室につき平日 NT$1,500、週末・祝日 NT$2,000 がかかります。",
+      "「希望する」を選択した場合、ご利用になる客室のみをご用意し、その他の客室はほかのお客様には販売しません。2027年1月1日以降の宿泊では、未使用の客室1室につき追加料金として平日 NT$1,500、休日・繁忙日 NT$2,000、春節期間 NT$3,000 がかかります。それ以前の宿泊料金はお問い合わせください。",
     previewTitle: "問い合わせ文",
     previewIntro: "入力内容はここに自動で反映されます。何も入力していない状態でも、空欄のテンプレートをコピーできます。",
     copyText: "問い合わせ文をコピー",
@@ -115,7 +115,7 @@ const copy = {
     other: "기타 질문 또는 요청사항",
     otherPlaceholder: "도착 시간, 어린이 동반, 교통, EV 충전 등 알려주실 내용이 있다면 적어 주세요.",
     flexibleNote:
-      "‘예’를 선택하면 필요한 객실만 준비하고 나머지 객실은 다른 고객에게 판매하지 않습니다. 추가 프라이버시 요금은 사용하지 않는 객실 1실당 평일 NT$1,500, 주말 및 공휴일 NT$2,000입니다.",
+      "‘예’를 선택하면 필요한 객실만 준비하고 나머지 객실은 다른 고객에게 판매하지 않습니다. 2027년 1월 1일부터 숙박 시 추가 프라이버시 요금은 사용하지 않는 객실 1실당 평일 NT$1,500, 휴일·성수기 NT$2,000, 설 연휴 NT$3,000입니다. 그 이전 숙박 요금은 문의해 주세요.",
     previewTitle: "문의 내용",
     previewIntro: "입력한 내용이 자동으로 반영됩니다. 아무것도 입력하지 않은 상태에서도 빈 양식을 복사할 수 있습니다.",
     copyText: "문의 내용 복사",
